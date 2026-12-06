@@ -4,11 +4,11 @@
 > **这是 MoneyLens 的第一代 Python + Flet 原型仓库。**
 > 后续已全面重构升级为更轻量、支持真图表交互与离线本地存储的第二代版本：**[MoneyLens v2 (PWA & Android App)](https://github.com/yang79726/moneylens2)**（获 **2026 年中国大学生计算机设计大赛省级一等奖**）。
 >
-> 🔗 **在线直接体验 v2 正式版**：[https://yang79726.github.io/moneylens2/](https://yang79726.github.io/moneylens2/)
+>  **在线直接体验 v2 正式版**：[https://yang79726.github.io/moneylens2/](https://yang79726.github.io/moneylens2/)
 
 ---
 
-## 📌 项目定位与演进说明
+##  项目定位与演进说明
 
 **MoneyLens v1** 是个人财务智能分析工具的初代探索版本，基于 **Python + [Flet](https://flet.dev/) (0.21.2) + Pandas + OpenPyXL** 构建，旨在实现不依赖云端服务器、本地解析微信与支付宝账单的跨端财务分析界面。
 
@@ -16,7 +16,7 @@
 
 ---
 
-## ✨ 核心功能 (v1 实现)
+##  核心功能 (v1 实现)
 
 - **跨平台账单导入与多编码适配**（`data_processor.py`）
   - 支持 **支付宝 `.csv`**（自动识别 `gbk` / `utf-8-sig` / `utf-8` / `gb18030` 编码与表头定位）及 **微信支付 `.xlsx` / `.csv`** 账单解析。
@@ -34,7 +34,7 @@
 
 ---
 
-## 📁 文件结构
+##  文件结构
 
 ```text
 moneylens/
@@ -48,7 +48,7 @@ moneylens/
 
 ---
 
-## 🚀 本地运行方式
+##  本地运行方式
 
 ### 环境要求
 - Python 3.10+
@@ -64,6 +64,6 @@ python main.py
 
 ---
 
-## 📄 开源协议
+##  开源协议
 
 本项目基于 [MIT License](./LICENSE) 开源。
